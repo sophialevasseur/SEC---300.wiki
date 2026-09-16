@@ -9,6 +9,7 @@
    * `file zcat`
 
 4. Use the wc command and Bash shortcuts to display the size of the zcat file.
+   * wc esc+.
    * 
 
 
